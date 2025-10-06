@@ -1,6 +1,11 @@
 #include <stdint.h>
 #include "tm4c123gh6pm.h"
 
+// LED pins
+#define RED_LED   (1U<<1)   // PF1
+#define BLUE_LED  (1U<<2)   // PF2
+#define GREEN_LED (1U<<3)   // PF3
+
 // Switch pins
 #define SW2       (1U<<0)   // PF0
 #define SW1       (1U<<4)   // PF4
